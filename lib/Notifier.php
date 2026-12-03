@@ -86,7 +86,7 @@ class Notifier implements INotifier {
 
 			case 'credential_shared':
 				$notification->setParsedSubject(
-					(string)$l->t('%s shared "%s" with you. Click here to accept', $notification->getSubjectParameters())
+					(string)$l->t('%1$s shared "%2$s" with you. Click here to accept', $notification->getSubjectParameters())
 				);
 
 				// Deal with the actions for a known subject
@@ -105,13 +105,13 @@ class Notifier implements INotifier {
 
 			case 'credential_share_denied':
 				$notification->setParsedSubject(
-					(string)$l->t('%s has declined your share request for "%s".', $notification->getSubjectParameters())
+					(string)$l->t('%1$s has declined your share request for "%2$s".', $notification->getSubjectParameters())
 				);
 				return $notification;
 
 			case 'credential_share_accepted':
 				$notification->setParsedSubject(
-					(string)$l->t('%s has accepted your share request for "%s".', $notification->getSubjectParameters())
+					(string)$l->t('%1$s has accepted your share request for "%2$s".', $notification->getSubjectParameters())
 				);
 				return $notification;
 			default:
