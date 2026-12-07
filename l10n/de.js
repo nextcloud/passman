@@ -138,7 +138,7 @@ OC.L10N.register(
     "Year(s)" : "Jahr(e)",
     "Password generation settings" : "Einstellungen zur Passwortgenerierung",
     "Password length" : "Passwortlänge",
-    "Minimum amount of digits" : "Minimale Anzahl an Zeichen",
+    "Minimum amount of digits" : "Mindestanzahl an Ziffern",
     "Generate password on creation" : "Passwort bei Erstellung generieren",
     "Use uppercase letters" : "Großbuchstaben verwenden",
     "Use lowercase letters" : "Kleinbuchstaben verwenden",
