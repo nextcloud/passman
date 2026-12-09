@@ -58,7 +58,7 @@ OC.L10N.register(
     "Select CSV file" : "CSV-Datei auswählen",
     "Parsed {{rows}} lines from CSV file" : "{{rows}} Zeilen der CSV-Datei gelesen",
     "Skip first row" : "Erste Reihe überspringen",
-    "You need to assign the label field before you can start the import." : "Sie müssen das Beschriftungsfeld festlegen, bevor Sie den Import beginnen können.",
+    "You need to assign the label field before you can start the import." : "Das Beschriftungsfeld muss festgelegt werden, bevor der Import gestartet werden kann.",
     "The first 5 lines of the CSV are shown." : "Die ersten fünf Zeilen der CSV-Datei werden angezeigt. ",
     "Assign the proper fields to each column." : "Die passenden Felder jeder Spalte zuweisen.",
     "Example of imported credential" : "Beispiel einer importierten Anmeldeinformation ",
