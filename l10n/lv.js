@@ -173,6 +173,7 @@ OC.L10N.register(
     "Allow users on this server to share passwords with a link" : "Šajā serverī ļaut lietotājiem kopīgot paroles ar saiti",
     "Allow users on this server to share passwords with other users" : "Šajā serverī ļaut lietotājiem kopīgot paroles ar citiem lietotājiem",
     "Source account" : "Avota konts",
+    "Search for a user" : "Meklēt lietotāju",
     "Destination account" : "Adresāta konts",
     "Move" : "Pārvietot",
     "An error occurred!" : "Gadījās kļūda!",

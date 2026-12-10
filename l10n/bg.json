@@ -357,6 +357,7 @@
     "Allow users on this server to share passwords with other users" : "Разреши на потребителите, от сървъра, да споделят пароли с други потребители",
     "Move credentials from one account to another" : "Преместване на идентификационни данни от един профил в друг",
     "Source account" : "Профил на източник",
+    "Search for a user" : "Търсене на потребител",
     "Destination account" : "Целеви профил",
     "Move" : "Преместване",
     "Credentials moved!" : "Идентификационните данни са преместени!",

@@ -358,6 +358,7 @@ OC.L10N.register(
     "Allow users on this server to share passwords with other users" : "Dovoli uporabnikom tega strežnika souporabo gesel z drugimi uporabniki",
     "Move credentials from one account to another" : "Premakni poverila iz enega računa v drugega",
     "Source account" : "Izvorni račun",
+    "Search for a user" : "Poišči uporabnika",
     "Destination account" : "Ciljni račun",
     "Move" : "Premakni",
     "Credentials moved!" : "Poverila so premaknjena!",
