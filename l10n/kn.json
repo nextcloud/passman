@@ -1,7 +1,26 @@
 { "translations": {
+    "Sharing" : "﻿ಹಂಚಿಕೆ",
+    "Username" : "﻿ಬಳಕೆಯ ಹೆಸರು",
+    "Size" : "﻿ ಗಾತ್ರ",
+    "Expiration date" : "ಮುಕ್ತಾಯ ದಿನಾಂಕ",
+    "Disabled" : "ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ",
+    "Export" : "ರಫ್ತು",
+    "Version" : "﻿ಆವೃತ್ತಿ",
+    "Import" : "ಆಮದು",
+    "User" : "User",
+    "Files" : "﻿ಕಡತಗಳು",
+    "Pending" : "﻿ಬಾಕಿ ಇದೆ",
+    "Save" : "Save",
+    "Cancel" : "Cancel",
     "Settings" : "ಆಯ್ಕೆ",
+    "Unshare" : "ಹಂಚಿಕೆಯನ್ನು ಹಿಂತೆಗೆ",
     "Password" : "ಗುಪ್ತಪದ",
     "Email" : "﻿ಇ-ಅಂಚೆ",
+    "URL" : "ಜಾಲದ ಕೊಂಡಿ",
+    "Edit" : "ಸಂಪಾದಿಸು",
+    "Delete" : "Delete",
+    "Move" : "Move",
+    "An error occurred!" : "ದೋಷ ಕಂಡುಬಂದಿದೆ!",
     "Dismiss" : "Dismiss"
 },"pluralForm" :"nplurals=2; plural=(n > 1);"
 }

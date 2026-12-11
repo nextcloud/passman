@@ -1,0 +1,25 @@
+{ "translations": {
+    "Done" : "Feito",
+    "Username" : "Nombre d'usuario",
+    "Actions" : "Acions",
+    "Size" : "Grandaria",
+    "Expiration date" : "Expiration date",
+    "Disabled" : "Desactivau",
+    "Public key" : "Clau publica",
+    "Read" : "Leyer",
+    "Write" : "Escribir",
+    "Files" : "Archivos",
+    "Pending" : "Pendient",
+    "Details" : "Detalles",
+    "Save" : "Save",
+    "Cancel" : "Cancel",
+    "Settings" : "Configuración",
+    "Password" : "Clau",
+    "Email" : "Correu electronico",
+    "Delete" : "Delete",
+    "Share" : "Compartir",
+    "Never" : "Nunca",
+    "Tags" : "Etiquetas",
+    "Dismiss" : "Dismiss"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}
