@@ -10,7 +10,7 @@
     "You updated %1$s" : "Sa uuendasid „%1$s“ kirjet",
     "%2$s has revised %1$s to the revision of %3$s" : "%2$s muutis „%1$s“ versiooni tagasi versiooniks „%3$s“",
     "You reverted %1$s back to the revision of %3$s" : "Sa muutsid „%1$s“ versiooni tagasi versiooniks „%3$s“",
-    "%3$s has renamed %1$s to %2$s" : "%3$s muutis „%1$s“ nime, uus nimi on „%2$s“",
+    "%3$s has renamed %1$s to %2$s" : "%3$s muutis „%1$s“ kirje nime, uus nimi on „%2$s“",
     "You renamed %1$s to %2$s" : "Sa muutsid „%1$s“ nime, uus nimi on „%2$s“",
     "%1$s has been deleted by %2$s" : "%2$s kustutas „%1$s“ kirje",
     "You deleted %1$s" : "Sa kustutasid „%1$s“ kirje",
