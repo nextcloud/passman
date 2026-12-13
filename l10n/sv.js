@@ -89,6 +89,7 @@ OC.L10N.register(
     "Poor" : "Mycket svagt",
     "Weak" : "Svagt",
     "Good" : "Bra",
+    "Strong" : "Starkt",
     "Toggle visibility" : "Växla synlighet",
     "Copy to clipboard" : "Kopiera till urklipp",
     "Copied to clipboard!" : "Kopierat till urklipp!",
