@@ -316,7 +316,7 @@ OC.L10N.register(
     "Change vault" : "Muuda andmehoidlat",
     "Deleted credentials" : "Kustutatud salasõnakirjed",
     "Logout" : "Logi välja",
-    "Donate" : "Anneta",
+    "Donate" : "Toeta rahaliselt",
     "Show All" : "Näita kõiki",
     "Tags" : "Sildid",
     "Search Tags" : "Otsi silte",
