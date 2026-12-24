@@ -291,6 +291,7 @@ OC.L10N.register(
     "Allow users on this server to share passwords with other users" : "Lejo përdoruesit në këtë server të ndajn fjalëkalimet me përdoruesit e tjerë",
     "Move credentials from one account to another" : "Lëvizi kredencialet nga një llogari te tjetra",
     "Source account" : "Llogaria burim",
+    "Search for a user" : "Kërkoni për një përdorues",
     "Destination account" : "Llogaria destinacion",
     "Move" : "Zhvendos",
     "Credentials moved!" : "Kredencialet u lëvizën!",

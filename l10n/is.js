@@ -356,6 +356,7 @@ OC.L10N.register(
     "Allow users on this server to share passwords with other users" : "Leyfa notendum á þessum þjóni að deila lykilorðum með öðrum notendum",
     "Move credentials from one account to another" : "Flytja auðkenni frá einum aðgangi til annars",
     "Source account" : "Upprunaaðgangur",
+    "Search for a user" : "Leita að notanda",
     "Destination account" : "Móttökuaðgangur",
     "Move" : "Færa",
     "Credentials moved!" : "Auðkenni flutt!",

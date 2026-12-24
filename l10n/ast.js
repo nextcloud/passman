@@ -192,6 +192,7 @@ OC.L10N.register(
     "Disable context menu" : "Deshabilitar menú contestual",
     "Disable JavaScript debugger" : "Deshabilitar depurador JavaScript",
     "Source account" : "Cuenta d'orixe",
+    "Search for a user" : "Buscar un usuariu",
     "Destination account" : "Cuenta de destín",
     "Move" : "Mover",
     "Credentials moved!" : "¡Moviéronse les credenciales!",

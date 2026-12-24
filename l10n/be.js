@@ -72,6 +72,7 @@ OC.L10N.register(
     "Remind me later" : "Нагадаць пазней",
     "Ignore" : "Ігнараваць",
     "Passwords" : "Паролі",
+    "Search for a user" : "Пошук карыстальніка",
     "Move" : "Перамясціць",
     "Reason" : "Прычына",
     "Connection to server lost" : "Злучэнне з серверам страчана",

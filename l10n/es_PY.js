@@ -285,6 +285,7 @@ OC.L10N.register(
     "Allow users on this server to share passwords with other users" : "Permitir a los usuarios en este servidor compartir contraseñas con otros usuarios",
     "Move credentials from one account to another" : "Mover credenciales de una cuenta a otra",
     "Source account" : "Cuenta fuente",
+    "Search for a user" : "Buscar un usuario",
     "Destination account" : "Cuenta destino",
     "Move" : "Mover",
     "Credentials moved!" : "¡Se movieron las credenciales!",
