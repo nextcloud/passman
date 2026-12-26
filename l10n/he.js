@@ -281,6 +281,7 @@ OC.L10N.register(
     "Allow users on this server to share passwords with other users" : "לאפשר למשתמשים בשרת זה לשתף ססמאות עם משתמשים אחרים",
     "Move credentials from one account to another" : "להעביר פרטי גישה מחשבון אחד לאחר",
     "Source account" : "חשבון מקור",
+    "Search for a user" : "חיפוש משתמש",
     "Destination account" : "חשבון יעד",
     "Move" : "העברה",
     "Credentials moved!" : "פרטי הגישה הועברו!",

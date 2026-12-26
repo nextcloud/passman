@@ -359,6 +359,7 @@ OC.L10N.register(
     "Allow users on this server to share passwords with other users" : "Izinkan pengguna di server ini membagikan kata sandi dengan pengguna lain",
     "Move credentials from one account to another" : "Pindahkan kredensial dari satu akun ke akun lain",
     "Source account" : "Akun sumber",
+    "Search for a user" : "Cari pengguna",
     "Destination account" : "Akun tujuan",
     "Move" : "Pindahkan",
     "Credentials moved!" : "Kredensial dipindahkan!",

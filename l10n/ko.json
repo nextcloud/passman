@@ -340,6 +340,7 @@
     "Allow users on this server to share passwords with other users" : "이 서버의 사용자가 다른 사용자와 암호를 공유할 수 있도록 허용",
     "Move credentials from one account to another" : "한 계정에서 다른 계정으로 인증 정보 이동",
     "Source account" : "원본 계정",
+    "Search for a user" : "사용자 검색",
     "Destination account" : "대상 계정",
     "Move" : "이동",
     "Credentials moved!" : "인증 정보를 이동했습니다!",
