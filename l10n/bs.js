@@ -15,6 +15,7 @@ OC.L10N.register(
     "Expiration date" : "Datum isteka",
     "Disabled" : "Onemogućeno",
     "Export" : "Izvezi",
+    "Change" : "Promijeni",
     "Version" : "Verzija",
     "Import" : "Uvezi",
     "User" : "User",

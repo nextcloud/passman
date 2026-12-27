@@ -161,7 +161,7 @@ OC.L10N.register(
     "Total progress" : "Progrés total",
     "About Passman" : "Quant a Passman",
     "Version" : "Versió",
-    "Donate to support development" : "Dóna suport al desenvolupament",
+    "Donate to support development" : "Fes un donatiu per donar suport al desenvolupament",
     "Bookmarklet" : "Miniaplicació d'adreces d'interès",
     "Save your passwords with one click." : "Deseu les vostres contrasenyes fent un clic.",
     "Drag below button to your bookmark toolbar." : "Arrossegueu el botó de sota a la vostra barra d'adreces d'interès.",

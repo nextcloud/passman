@@ -22,6 +22,7 @@ OC.L10N.register(
     "Expiration date" : "Verfallsdatum",
     "Disabled" : "Desaktivéiert",
     "Export" : "Exportéieren",
+    "Change" : "Änneren",
     "Version" : "Versioun",
     "Import" : "Import",
     "Key size" : "Schlësselgréisst",

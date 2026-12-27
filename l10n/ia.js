@@ -19,6 +19,7 @@ OC.L10N.register(
     "Expiration date" : "Data de expiration",
     "No expiration date set" : "Nulle data de expiration definite",
     "Export" : "Exportar",
+    "Change" : "Cambiar",
     "Version" : "Version",
     "Public key" : "Clave public",
     "User" : "User",

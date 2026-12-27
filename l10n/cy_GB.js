@@ -16,6 +16,7 @@ OC.L10N.register(
     "Size" : "Maint",
     "Expiration date" : "Dyddiad dod i ben",
     "Export" : "Allforio",
+    "Change" : "Newid",
     "Version" : "Fersiwn",
     "Import" : "Mewnforio",
     "User" : "Defnyddwyr",

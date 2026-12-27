@@ -19,6 +19,7 @@ OC.L10N.register(
     "Secret" : "Geheim",
     "Expiration date" : "Vervaldatum",
     "Export" : "Voer uit",
+    "Change" : "Verander",
     "Version" : "Weergawe",
     "Bookmarklet" : "Boekmerkie",
     "Import" : "Invoer",

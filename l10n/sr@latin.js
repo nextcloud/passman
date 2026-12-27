@@ -14,6 +14,7 @@ OC.L10N.register(
     "Type" : "Tip",
     "Expiration date" : "Datum isteka",
     "Export" : "Izvezi",
+    "Change" : "Promeni",
     "Version" : "Verzija",
     "User" : "Korisnik",
     "Read" : "Čitaj",
