@@ -18,6 +18,7 @@ OC.L10N.register(
     "Filename" : "Lêernaam",
     "Secret" : "Geheim",
     "Expiration date" : "Vervaldatum",
+    "Disabled" : "Disabled",
     "Export" : "Voer uit",
     "Change" : "Verander",
     "Version" : "Weergawe",

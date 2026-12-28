@@ -9,6 +9,7 @@ OC.L10N.register(
     "Type" : "Seòrsa",
     "Filename" : "Ainm an fhaidhle",
     "Expiration date" : "Expiration date",
+    "Disabled" : "Disabled",
     "Version" : "Tionndadh",
     "User" : "Cleachdaiche",
     "Files" : "Faidhlichean",

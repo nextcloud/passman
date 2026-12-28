@@ -18,6 +18,7 @@ OC.L10N.register(
     "Size" : "Dimension",
     "Expiration date" : "Data de expiration",
     "No expiration date set" : "Nulle data de expiration definite",
+    "Disabled" : "Disabled",
     "Export" : "Exportar",
     "Change" : "Cambiar",
     "Version" : "Version",

@@ -21,6 +21,7 @@ OC.L10N.register(
     "Filename" : "Fayl nomi",
     "Size" : "O'lchami",
     "Expiration date" : "Tugash muddati",
+    "Disabled" : "Disabled",
     "Export" : "Eksport",
     "Version" : "Versiya",
     "Import" : "Import",

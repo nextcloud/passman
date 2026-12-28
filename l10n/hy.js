@@ -8,6 +8,7 @@ OC.L10N.register(
     "Type" : "Տիպ",
     "Size" : "Չափս",
     "Expiration date" : "Վավերականության ժամկետ",
+    "Disabled" : "Disabled",
     "Export" : "Արտահանում",
     "Version" : "Տարբերակ",
     "Import" : "Ներմուծում",

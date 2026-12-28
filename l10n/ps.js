@@ -1,0 +1,25 @@
+OC.L10N.register(
+    "passman",
+    {
+    "You created %1$s" : "تاسې %1$s جوړ کړی",
+    "You renamed %1$s to %2$s" : "تاسې %1$s فایل %2$s نوم ته اړولی ",
+    "You deleted %1$s" : "تاسې %1$s ړنګ کړی",
+    "Share link" : "د شرېکولو لېنک",
+    "Username" : "کارن نوم",
+    "Actions" : "کړنې",
+    "Size" : "کچه",
+    "Expiration date" : "د پای نېټه",
+    "Disabled" : "Disabled",
+    "Pending" : "د انتظار په حال کې",
+    "Details" : "معلومات",
+    "Save" : "Save",
+    "Cancel" : "Cancel",
+    "Settings" : "سمونې",
+    "Unshare" : "له شرېکوالي ويستل",
+    "Delete" : "Delete",
+    "Tags" : "نښکې",
+    "email" : "ايمیل",
+    "Move" : "انتقال",
+    "Dismiss" : "Dismiss"
+},
+"nplurals=2; plural=(n != 1);");

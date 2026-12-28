@@ -15,6 +15,7 @@ OC.L10N.register(
     "Filename" : "Enw ffeil",
     "Size" : "Maint",
     "Expiration date" : "Dyddiad dod i ben",
+    "Disabled" : "Disabled",
     "Export" : "Allforio",
     "Change" : "Newid",
     "Version" : "Fersiwn",

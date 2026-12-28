@@ -9,6 +9,7 @@ OC.L10N.register(
     "Type" : "Görnüşi",
     "Filename" : "Faýlyň ady",
     "Expiration date" : "Expiration date",
+    "Disabled" : "Disabled",
     "User" : "Ulanyjy",
     "Pending" : "Garaşylýar",
     "Details" : "Jikme-jiklikler",

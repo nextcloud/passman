@@ -108,6 +108,7 @@ OC.L10N.register(
     "Expiration date" : "Fecha de expiración",
     "No expiration date set" : "No se ha establecido la fecha de expiración",
     "Renew interval" : "Intervalo de renovación",
+    "Disabled" : "Disabled",
     "Day(s)" : "Día(s)",
     "Week(s)" : "Semana(s)",
     "Month(s)" : "Mes(es)",

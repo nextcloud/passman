@@ -11,6 +11,7 @@ OC.L10N.register(
     "Actions" : "செயல்கள்",
     "Size" : "அளவு",
     "Expiration date" : "காலவதியாகும் திகதி",
+    "Disabled" : "Disabled",
     "Export" : "ஏற்றுமதி",
     "Import" : "இறக்குமதி",
     "Uploading" : "Uploading",
