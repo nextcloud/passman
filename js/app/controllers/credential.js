@@ -33,8 +33,8 @@
 	 */
 	angular.module('passmanApp')
 		.controller('CredentialCtrl', ['$scope', 'VaultService', 'SettingsService', '$location', 'CredentialService',
-			'$rootScope', 'FileService', 'EncryptService', 'TagService', '$timeout', 'NotificationService', 'CacheService', 'ShareService', 'SharingACL', '$interval', '$filter', '$routeParams', '$translate',
-			function ($scope, VaultService, SettingsService, $location, CredentialService, $rootScope, FileService, EncryptService, TagService, $timeout, NotificationService, CacheService, ShareService, SharingACL, $interval, $filter, $routeParams, $translate) {
+			'$rootScope', 'FileService', 'EncryptService', 'TagService', '$timeout', 'NotificationService', 'CacheService', 'ShareService', 'SharingACL', '$interval', '$filter', '$routeParams', '$translate', 'MainViewFields',
+			function ($scope, VaultService, SettingsService, $location, CredentialService, $rootScope, FileService, EncryptService, TagService, $timeout, NotificationService, CacheService, ShareService, SharingACL, $interval, $filter, $routeParams, $translate, MainViewFields) {
 				$scope.active_vault = VaultService.getActiveVault();
 				if (!SettingsService.getSetting('defaultVault') || !SettingsService.getSetting('defaultVaultPass')) {
 					if (!$scope.active_vault) {
@@ -371,6 +371,45 @@
 				$scope.switchViewMode = function (viewMode) {
 					$scope.view_mode = viewMode;
 				};
+
+				var getMainViewFields = function () {
+					var vaultSettings = $scope.active_vault && $scope.active_vault.vault_settings;
+					if (vaultSettings && angular.isArray(vaultSettings.main_view_fields)) {
+						return vaultSettings.main_view_fields.filter(function (field) {
+							return MainViewFields.options.some(function (option) {
+								return option.id === field;
+							});
+						});
+					}
+					return angular.copy(MainViewFields.defaults);
+				};
+
+				$scope.main_view_fields = getMainViewFields();
+				$scope.isMainViewFieldEnabled = function (field) {
+					return $scope.main_view_fields.indexOf(field) !== -1;
+				};
+
+				// Only non-secret text fields are safe to show in the credential list.
+				$scope.getVisibleCustomFields = function (credential) {
+					if (!$scope.isMainViewFieldEnabled('custom_fields') || !credential || !angular.isArray(credential.custom_fields)) {
+						return [];
+					}
+					return credential.custom_fields.filter(function (field) {
+						if (!field) {
+							return false;
+						}
+						var isTextField = field.field_type === 'text' || !field.field_type;
+						var hasValue = angular.isString(field.value) && field.value !== '';
+						return !field.secret && isTextField && hasValue;
+					});
+				};
+
+				// Reload the selected fields when the vault settings change.
+				$scope.$watch(function () {
+					return $scope.active_vault && $scope.active_vault.vault_settings;
+				}, function () {
+					$scope.main_view_fields = getMainViewFields();
+				}, true);
 
                 $rootScope.$on('push_decrypted_credential_to_list', function () {
                     $rootScope.$broadcast('credentials_loaded');

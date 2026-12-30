@@ -1237,6 +1237,35 @@
   margin-right: 3px;
 }
 
+.credential-summary {
+  clear: both;
+  display: flex;
+  flex-direction: column;
+  margin-top: 6px;
+  font-size: 0.85em;
+  line-height: 1.4;
+}
+.credential-summary .credential-summary-row {
+  display: block;
+  width: 100%;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+.credential-summary .credential-summary-row + .credential-summary-row {
+  margin-top: 3px;
+}
+.credential-summary .credential-summary-label {
+  font-weight: 600;
+  margin-right: 4px;
+}
+.credential-summary .credential-summary-value {
+  white-space: pre-line;
+}
+
+.grid-view .credential-summary {
+  font-size: 0.65em;
+}
+
 .credential_field {
   overflow: hidden;
 }
@@ -1879,6 +1908,18 @@ label[for=confirmVaultPWChange] {
 label[for=confirmVaultDelete], label[for=skipFirstRow] {
   margin-top: 10px;
   margin-bottom: 10px;
+}
+
+.main-view-settings .main-view-field-option {
+  margin-bottom: 8px;
+}
+.main-view-settings .main-view-field-option input[type="checkbox"] {
+  display: inline-block;
+  width: auto;
+}
+.main-view-settings .main-view-field-option label {
+  display: inline-block;
+  margin-left: 6px;
 }
 
 /**

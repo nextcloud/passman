@@ -1,6 +1,18 @@
 <div class="row">
 	<div class="col-xs-12 col-md-6">
 
+		<!-- The credential label stays visible; only optional fields are configurable. -->
+		<div class="setting-group margin-bottom-25 main-view-settings">
+			<h3>{{ 'settings.main.view.fields' | translate }}</h3>
+			<p>{{ 'settings.main.view.fields.hint' | translate }}</p>
+			<div class="main-view-field-option" ng-repeat="option in main_view_field_options track by option.id">
+				<input id="mainViewField{{ option.id }}" class="checkbox" type="checkbox"
+					   ng-model="option.selected" ng-change="updateMainViewFields()">
+				<label for="mainViewField{{ option.id }}">{{ option.label | translate }}</label>
+			</div>
+			<button class="button" ng-click="saveVaultSettings()">{{ 'save' | translate }}</button>
+		</div>
+
 		<div class="setting-group margin-bottom-25">
 			<h3>{{ 'rename.vault' | translate}}</h3>
 			<label>{{ 'rename.vault.name' | translate}}</label>
