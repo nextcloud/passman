@@ -258,7 +258,7 @@
     "Share" : "แชร์",
     "Recover" : "กู้คืน",
     "Destroy" : "ทำลาย",
-    "Use regex" : "ใช้ regex",
+    "Use regex" : "ใช้นิพจน์ปกติ",
     "You have incoming share requests." : "คุณมีคำขอแชร์ที่เข้ามา",
     "If you want to put the credential in another vault," : "หากคุณต้องการใส่ข้อมูลประจำตัวในตู้นิรภัยอื่น",
     "log out of this vault and log into the vault you want the shared credential in." : "ให้ออกจากระบบตู้นิรภัยนี้ แล้วเข้าสู่ตู้นิรภัยที่ต้องการใส่ข้อมูลประจำตัวที่แชร์มา",
