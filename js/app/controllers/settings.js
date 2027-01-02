@@ -32,11 +32,42 @@
 	 * Controller of the passmanApp
 	 */
 	angular.module('passmanApp')
-		.controller('SettingsCtrl', ['$scope', '$rootScope', 'SettingsService', 'VaultService', 'CredentialService', 'UrlService', '$location', '$routeParams', '$http', 'EncryptService', 'NotificationService', '$sce', '$translate',
-			function ($scope, $rootScope, SettingsService, VaultService, CredentialService, UrlService, $location, $routeParams, $http, EncryptService, NotificationService, $sce, $translate) {
+		.controller('SettingsCtrl', ['$scope', '$rootScope', 'SettingsService', 'VaultService', 'CredentialService', 'UrlService', '$location', '$routeParams', '$http', 'EncryptService', 'NotificationService', '$sce', '$translate', 'MainViewFields',
+			function ($scope, $rootScope, SettingsService, VaultService, CredentialService, UrlService, $location, $routeParams, $http, EncryptService, NotificationService, $sce, $translate, MainViewFields) {
 				$scope.vault_settings = {};
 				$scope.new_vault_name = '';
 				$scope.showGenericImport = false;
+
+				$scope.main_view_field_options = MainViewFields.options.map(function (option) {
+					return {
+						id: option.id,
+						label: option.label,
+						selected: false
+					};
+				});
+
+				$scope.updateMainViewFields = function () {
+					$scope.vault_settings.main_view_fields = $scope.main_view_field_options
+						.filter(function (option) {
+							return option.selected;
+						})
+						.map(function (option) {
+							return option.id;
+						});
+				};
+
+				var initializeMainViewFields = function () {
+					var selectedFields = $scope.vault_settings.main_view_fields;
+					if (!angular.isArray(selectedFields)) {
+						selectedFields = MainViewFields.defaults;
+					}
+					angular.forEach($scope.main_view_field_options, function (option) {
+						option.selected = selectedFields.indexOf(option.id) !== -1;
+					});
+					$scope.updateMainViewFields();
+				};
+
+				initializeMainViewFields();
 
 				$scope.active_vault = VaultService.getActiveVault();
 				if (!SettingsService.getSetting('defaultVault') || !SettingsService.getSetting('defaultVaultPass')) {
@@ -57,7 +88,9 @@
 					vault.vaultKey = VaultService.getActiveVault().vaultKey;
 					delete vault.credentials;
 					VaultService.setActiveVault(vault);
-					$scope.vault_settings = vault.vault_settings;
+					$scope.vault_settings = vault.vault_settings || {};
+					$scope.new_vault_name = vault.name;
+					initializeMainViewFields();
 					if (!$scope.vault_settings.hasOwnProperty('pwSettings')) {
 						$scope.vault_settings.pwSettings = {
 							'length': 12,
@@ -94,12 +127,19 @@
 
 
 				$scope.saveVaultSettings = function () {
+					$scope.updateMainViewFields();
 					let _vault = $scope.active_vault;
 					_vault.name = $scope.new_vault_name;
 					_vault.vault_settings = angular.copy($scope.vault_settings);
+					// Settings updates must not send credentials to the vault endpoint.
+					delete _vault.credentials;
 					VaultService.updateVault(_vault).then(function () {
-						//VaultService.setActiveVault(_vault);
-						$scope.active_vault.name = angular.copy(_vault.name);
+						VaultService.setActiveVault(_vault);
+						$scope.active_vault = VaultService.getActiveVault();
+						// Force the main view to reload and decrypt credentials after settings change.
+						if ($rootScope.vaultCache) {
+							$rootScope.vaultCache[$scope.active_vault.guid] = null;
+						}
 						NotificationService.showNotification($translate.instant('settings.saved'), 5000);
 					});
 				};

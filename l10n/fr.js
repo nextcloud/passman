@@ -69,6 +69,8 @@ OC.L10N.register(
     "Save in Passman" : "Sauvegarder dans Passman",
     "Settings saved" : "Paramètres enregistrés",
     "General settings" : "Paramètres généraux",
+    "Fields shown in the main view" : "Champs affichés dans la vue principale",
+    "Choose which non-secret fields to show below each credential label." : "Choisissez les champs non secrets à afficher sous le libellé de chaque identifiant.",
     "Password audit" : "Audit des mots de passe",
     "Password settings" : "Paramètres des mots de passe",
     "Import credentials" : "Importer les identifiants",

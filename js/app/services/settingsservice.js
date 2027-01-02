@@ -32,6 +32,17 @@
 	 * Service in the passmanApp.
 	 */
 	angular.module('passmanApp')
+		.constant('MainViewFields', {
+			// Optional fields shown below a credential label in the main vault view.
+			defaults: ['username', 'email', 'description'],
+			options: [
+				{ id: 'username', label: 'user' },
+				{ id: 'email', label: 'email' },
+				{ id: 'description', label: 'description' },
+				{ id: 'url', label: 'url' },
+				{ id: 'custom_fields', label: 'custom.fields' }
+			]
+		})
 		.service('SettingsService', ['UrlService', 'localStorageService', '$http', '$rootScope', function (UrlService, localStorageService, $http, $rootScope) {
 			var settings = {
 				defaultVault: null,

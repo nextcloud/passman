@@ -121,3 +121,19 @@ label[for=confirmVaultDelete], label[for=skipFirstRow] {
   margin-top: 10px;
   margin-bottom: 10px;
 }
+
+.main-view-settings {
+  .main-view-field-option {
+    margin-bottom: 8px;
+
+    input[type="checkbox"] {
+      display: inline-block;
+      width: auto;
+    }
+
+    label {
+      display: inline-block;
+      margin-left: 6px;
+    }
+  }
+}

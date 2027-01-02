@@ -38,4 +38,36 @@ describe('CredentialCtrl', function() {
 			expect(scope.selectedCredential).toEqual(false);
 		});
 	});
+
+	describe('Main view fields', function() {
+		it('uses username, email, and description by default', function() {
+			expect(scope.main_view_fields).toEqual(['username', 'email', 'description']);
+		});
+
+		it('returns only non-empty, non-secret text custom fields', function() {
+			scope.main_view_fields = ['custom_fields'];
+			var credential = {
+				custom_fields: [
+					{ label: 'Text', value: 'visible', field_type: 'text' },
+					{ label: 'Secret', value: 'hidden', field_type: 'password', secret: true },
+					{ label: 'File', value: { filename: 'secret.txt' }, field_type: 'file' },
+					{ label: 'Empty', value: '', field_type: 'text' },
+					{ label: 'Legacy', value: 'also visible' },
+					{ label: 'Object', value: { unexpected: true }, field_type: 'text' }
+				]
+			};
+
+			expect(scope.getVisibleCustomFields(credential)).toEqual([
+				credential.custom_fields[0],
+				credential.custom_fields[4]
+			]);
+		});
+
+		it('does not return custom fields when they are disabled', function() {
+			scope.main_view_fields = ['username'];
+			expect(scope.getVisibleCustomFields({ custom_fields: [
+				{ label: 'Text', value: 'hidden', field_type: 'text' }
+			] })).toEqual([]);
+		});
+	});
 });
