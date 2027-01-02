@@ -139,7 +139,6 @@ OC.L10N.register(
     "Save keys" : "Tallenna avaimet",
     "Generate sharing keys" : "Luo jakamisavaimet",
     "Generating sharing keys" : "Luodaan jakamisavaimia",
-    "Minimum password stength" : "Salasanan vähimmäisvahvuus",
     "Start scan" : "Aloita skannaus",
     "Result" : "Tulos",
     "Action" : "Toiminto",

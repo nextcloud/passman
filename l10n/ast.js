@@ -121,7 +121,6 @@ OC.L10N.register(
     "Save keys" : "Guardar claves",
     "Generate sharing keys" : "Xenerar claves de compartición",
     "Generating sharing keys" : "Xenerando claves de comparticin",
-    "Minimum password stength" : "Fuercia mínimo de contraseña",
     "Start scan" : "Aniciar escanéu",
     "Result" : "Resultáu",
     "A total of {{scan_result}} weak credentials were found." : "Alcontráronse un total de {{scan_result}} credenciales febles",
