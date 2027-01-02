@@ -249,7 +249,7 @@ class TranslationController extends ApiController {
 
 			// templates/views/partials/forms/settings/tool.html
 			'tool.intro' => $this->trans->t('The password tool scans your password, calculates average cracking time, listing those below the threshold'),
-			'min.strength' => $this->trans->t('Minimum password stength'),
+			'min.strength' => $this->trans->t('Minimum password strength'),
 			'scan.start' => $this->trans->t('Start scan'),
 			'scan.result.msg' => $this->trans->t('Result'),
 			'scan.result' => $this->trans->t('A total of {{scan_result}} weak credentials were found.'),
